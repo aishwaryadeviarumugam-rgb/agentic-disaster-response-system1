@@ -1,0 +1,37 @@
+{
+  "generated_at_ist": "2026-12-01 10:22:05 IST",
+  "navigation_constellation": "ISRO NavIC (IRNSS) + GPS",
+  "depot_total_fleet": {
+    "boats": 3,
+    "med_teams": 3,
+    "uavs": 4
+  },
+  "remaining_fleet": {
+    "boats": 1,
+    "med_teams": 1,
+    "uavs": 2
+  },
+  "allocations": [
+    {
+      "zone_id": "ZONE-ALPHA-01",
+      "priority": "CRITICAL",
+      "boats": 1,
+      "medical_teams": 1,
+      "uav_drops": 1
+    },
+    {
+      "zone_id": "ZONE-BETA-02",
+      "priority": "HIGH",
+      "boats": 1,
+      "medical_teams": 1,
+      "uav_drops": 0
+    },
+    {
+      "zone_id": "ZONE-GAMMA-03",
+      "priority": "MODERATE",
+      "boats": 0,
+      "medical_teams": 0,
+      "uav_drops": 1
+    }
+  ]
+}

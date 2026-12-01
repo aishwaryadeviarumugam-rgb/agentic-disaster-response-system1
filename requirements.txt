@@ -1,0 +1,16 @@
+ultralytics
+supervision
+opencv-python-headless
+geopandas
+shapely
+osmnx
+networkx
+pyproj
+folium
+gradio
+gtts
+google-genai
+pandas
+numpy
+matplotlib
+onnxruntime

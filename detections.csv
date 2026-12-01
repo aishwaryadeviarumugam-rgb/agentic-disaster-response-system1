@@ -1,0 +1,6 @@
+track_id,class,damage_status,confidence,bbox,lat,lon,timestamp_sec
+1,person,stranded_on_rooftop,0.91,"[295, 205, 325, 235]",13.013105,80.224145,1.0
+2,person,stranded_in_water,0.88,"[330, 210, 360, 240]",13.013086,80.224168,1.5
+3,car,submerged_vehicle,0.94,"[540, 320, 650, 385]",13.012858,80.224273,2.0
+4,building,severe_flood_damage,0.89,"[200, 100, 420, 250]",13.013088,80.22414,2.5
+5,road_segment,flooded_impassable,0.93,"[480, 280, 760, 440]",13.012869,80.224299,3.0

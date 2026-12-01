@@ -1,0 +1,47 @@
+{
+  "zone_id": "ZONE-ALPHA-01",
+  "priority_score": 95,
+  "priority_level": "CRITICAL",
+  "target_coords": [
+    13.013105,
+    80.224145
+  ],
+  "safe_route_coords": [
+    [
+      13.016,
+      80.22
+    ],
+    [
+      13.0145,
+      80.222
+    ],
+    [
+      13.0118,
+      80.2215
+    ],
+    [
+      13.0122,
+      80.2243
+    ]
+  ],
+  "blocked_segment": [
+    [
+      13.0145,
+      80.222
+    ],
+    [
+      13.013,
+      80.2238
+    ],
+    [
+      13.0122,
+      80.2243
+    ]
+  ],
+  "agent_traces": {
+    "1_Image_Interpretation_Agent": "Detected 2 stranded person(s), 1 submerged vehicle, and 1 flooded structure.",
+    "2_Damage_Analysis_Agent": "Severity: CRITICAL. Sentinel-1 SAR + UAV fusion confirms road inundation and structural water intrusion.",
+    "3_Spatial_Reasoning_Agent": "Bypassed flooded main artery via West Corridor (630m safe detour).",
+    "4_Resource_Planning_Agent": "Dispatch 1 Inflatable Rescue Boat + 1 Medical Team from Staging Depot to (13.013105, 80.224145). ETA: 6 mins."
+  }
+}

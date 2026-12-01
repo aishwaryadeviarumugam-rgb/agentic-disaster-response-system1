@@ -1,0 +1,130 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.224145,
+          13.013105
+        ]
+      },
+      "properties": {
+        "track_id": 1,
+        "class": "person",
+        "damage_status": "stranded_on_rooftop",
+        "confidence": 0.91,
+        "bbox": [
+          295,
+          205,
+          325,
+          235
+        ],
+        "lat": 13.013105,
+        "lon": 80.224145,
+        "timestamp_sec": 1.0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.224168,
+          13.013086
+        ]
+      },
+      "properties": {
+        "track_id": 2,
+        "class": "person",
+        "damage_status": "stranded_in_water",
+        "confidence": 0.88,
+        "bbox": [
+          330,
+          210,
+          360,
+          240
+        ],
+        "lat": 13.013086,
+        "lon": 80.224168,
+        "timestamp_sec": 1.5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.224273,
+          13.012858
+        ]
+      },
+      "properties": {
+        "track_id": 3,
+        "class": "car",
+        "damage_status": "submerged_vehicle",
+        "confidence": 0.94,
+        "bbox": [
+          540,
+          320,
+          650,
+          385
+        ],
+        "lat": 13.012858,
+        "lon": 80.224273,
+        "timestamp_sec": 2.0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.22414,
+          13.013088
+        ]
+      },
+      "properties": {
+        "track_id": 4,
+        "class": "building",
+        "damage_status": "severe_flood_damage",
+        "confidence": 0.89,
+        "bbox": [
+          200,
+          100,
+          420,
+          250
+        ],
+        "lat": 13.013088,
+        "lon": 80.22414,
+        "timestamp_sec": 2.5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.224299,
+          13.012869
+        ]
+      },
+      "properties": {
+        "track_id": 5,
+        "class": "road_segment",
+        "damage_status": "flooded_impassable",
+        "confidence": 0.93,
+        "bbox": [
+          480,
+          280,
+          760,
+          440
+        ],
+        "lat": 13.012869,
+        "lon": 80.224299,
+        "timestamp_sec": 3.0
+      }
+    }
+  ]
+}

@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_a5d3868b42ba9baf68820da39feddb96 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_a5d3868b42ba9baf68820da39feddb96" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_a5d3868b42ba9baf68820da39feddb96 = L.map(
+                "map_a5d3868b42ba9baf68820da39feddb96",
+                {
+                    center: [13.013105, 80.224145],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 16,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_62673ff07fbebbc918654531f3c0e859 = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_62673ff07fbebbc918654531f3c0e859.addTo(map_a5d3868b42ba9baf68820da39feddb96);
+        
+    
+            var tile_layer_59cf3bf354ac85e1f6090c6d5044fc1a = L.tileLayer(
+                "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}",
+                {
+  "minZoom": 0,
+  "maxZoom": 18,
+  "maxNativeZoom": 18,
+  "noWrap": false,
+  "attribution": "Esri",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_59cf3bf354ac85e1f6090c6d5044fc1a.addTo(map_a5d3868b42ba9baf68820da39feddb96);
+        
+    
+            var circle_marker_341d49e92d4e8284f1bae1b5fb51cd83 = L.circleMarker(
+                [13.013105, 80.224145],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_a5d3868b42ba9baf68820da39feddb96);
+        
+    
+        var popup_128b23734eb88784c50821f141705c0d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c6bb39f2d3a2f213f18a73ac60a4c783 = $(`<div id="html_c6bb39f2d3a2f213f18a73ac60a4c783" style="width: 100.0%; height: 100.0%;"><b>PERSON</b> (ID 1)<br>Status: stranded_on_rooftop<br>Conf: 0.91</div>`)[0];
+                popup_128b23734eb88784c50821f141705c0d.setContent(html_c6bb39f2d3a2f213f18a73ac60a4c783);
+            
+        
+
+        circle_marker_341d49e92d4e8284f1bae1b5fb51cd83.bindPopup(popup_128b23734eb88784c50821f141705c0d)
+        ;
+
+        
+    
+    
+            var circle_marker_b1d0981b99912385da31c80abeed2cd0 = L.circleMarker(
+                [13.013086, 80.224168],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_a5d3868b42ba9baf68820da39feddb96);
+        
+    
+        var popup_a8280965eb8e5da4d0fad0310ad15e8f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f83172439a483f61b6a6ae5167f5215e = $(`<div id="html_f83172439a483f61b6a6ae5167f5215e" style="width: 100.0%; height: 100.0%;"><b>PERSON</b> (ID 2)<br>Status: stranded_in_water<br>Conf: 0.88</div>`)[0];
+                popup_a8280965eb8e5da4d0fad0310ad15e8f.setContent(html_f83172439a483f61b6a6ae5167f5215e);
+            
+        
+
+        circle_marker_b1d0981b99912385da31c80abeed2cd0.bindPopup(popup_a8280965eb8e5da4d0fad0310ad15e8f)
+        ;
+
+        
+    
+    
+            var circle_marker_e854f15092f8e463e715068d7b21ca94 = L.circleMarker(
+                [13.012858, 80.224273],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_a5d3868b42ba9baf68820da39feddb96);
+        
+    
+        var popup_7b6134e8638d9daea64a92d3858035a2 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b9778d6e01fffdd68f3336f15f2f1ee6 = $(`<div id="html_b9778d6e01fffdd68f3336f15f2f1ee6" style="width: 100.0%; height: 100.0%;"><b>CAR</b> (ID 3)<br>Status: submerged_vehicle<br>Conf: 0.94</div>`)[0];
+                popup_7b6134e8638d9daea64a92d3858035a2.setContent(html_b9778d6e01fffdd68f3336f15f2f1ee6);
+            
+        
+
+        circle_marker_e854f15092f8e463e715068d7b21ca94.bindPopup(popup_7b6134e8638d9daea64a92d3858035a2)
+        ;
+
+        
+    
+    
+            var circle_marker_a68ab6984564490b2d26877638e49ccf = L.circleMarker(
+                [13.013088, 80.22414],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_a5d3868b42ba9baf68820da39feddb96);
+        
+    
+        var popup_e912ffa29087f3293bb9f0922b88357f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d41e48679a1f58bab2085c5e066b77d3 = $(`<div id="html_d41e48679a1f58bab2085c5e066b77d3" style="width: 100.0%; height: 100.0%;"><b>BUILDING</b> (ID 4)<br>Status: severe_flood_damage<br>Conf: 0.89</div>`)[0];
+                popup_e912ffa29087f3293bb9f0922b88357f.setContent(html_d41e48679a1f58bab2085c5e066b77d3);
+            
+        
+
+        circle_marker_a68ab6984564490b2d26877638e49ccf.bindPopup(popup_e912ffa29087f3293bb9f0922b88357f)
+        ;
+
+        
+    
+    
+            var circle_marker_9a370d4bbd6f7452c31b22d9c5f94ef4 = L.circleMarker(
+                [13.012869, 80.224299],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_a5d3868b42ba9baf68820da39feddb96);
+        
+    
+        var popup_cefd4b79ff0f03e5cf0502d69c139622 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ce8877299cf0cffb394406cd59806d46 = $(`<div id="html_ce8877299cf0cffb394406cd59806d46" style="width: 100.0%; height: 100.0%;"><b>ROAD_SEGMENT</b> (ID 5)<br>Status: flooded_impassable<br>Conf: 0.93</div>`)[0];
+                popup_cefd4b79ff0f03e5cf0502d69c139622.setContent(html_ce8877299cf0cffb394406cd59806d46);
+            
+        
+
+        circle_marker_9a370d4bbd6f7452c31b22d9c5f94ef4.bindPopup(popup_cefd4b79ff0f03e5cf0502d69c139622)
+        ;
+
+        
+    
+    
+            var poly_line_ce5ff2d63abb71842b2e6fdd04b249ab = L.polyline(
+                [[13.0145, 80.222], [13.013, 80.2238], [13.0122, 80.2243]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": "8", "dashOffset": null, "fill": false, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 5}
+            ).addTo(map_a5d3868b42ba9baf68820da39feddb96);
+        
+    
+            poly_line_ce5ff2d63abb71842b2e6fdd04b249ab.bindTooltip(
+                `<div>
+                     Blocked Flooded Road
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var poly_line_0757afb60d4432869f18d6f644f67c23 = L.polyline(
+                [[13.016, 80.22], [13.0145, 80.222], [13.0118, 80.2215], [13.0122, 80.2243]],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "green", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 6}
+            ).addTo(map_a5d3868b42ba9baf68820da39feddb96);
+        
+    
+            poly_line_0757afb60d4432869f18d6f644f67c23.bindTooltip(
+                `<div>
+                     Agent Recommended Safe Route
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_2c13ce3db07da2ce6a3d8437e8c981de = L.marker(
+                [13.016, 80.22],
+                {
+}
+            ).addTo(map_a5d3868b42ba9baf68820da39feddb96);
+        
+    
+            var icon_00a86edf01b060746c6ace97faf91ceb = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "plus",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_2525d645d4d4a93ebb6a03f6a98bde98 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_38c17de37a695aa9939768f6ed19da2f = $(`<div id="html_38c17de37a695aa9939768f6ed19da2f" style="width: 100.0%; height: 100.0%;">Rescue Staging Depot</div>`)[0];
+                popup_2525d645d4d4a93ebb6a03f6a98bde98.setContent(html_38c17de37a695aa9939768f6ed19da2f);
+            
+        
+
+        marker_2c13ce3db07da2ce6a3d8437e8c981de.bindPopup(popup_2525d645d4d4a93ebb6a03f6a98bde98)
+        ;
+
+        
+    
+    
+                marker_2c13ce3db07da2ce6a3d8437e8c981de.setIcon(icon_00a86edf01b060746c6ace97faf91ceb);
+            
+    
+            var marker_14868d228e242c5c15a1e08e75461405 = L.marker(
+                [13.013105, 80.224145],
+                {
+}
+            ).addTo(map_a5d3868b42ba9baf68820da39feddb96);
+        
+    
+            var icon_f622343e62f542ff55964903a2eb86b2 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "exclamation-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_dca95e48068dd1e50eced68154ddfdf3 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_23dfa0c8a761094aa6b77600678c7a56 = $(`<div id="html_23dfa0c8a761094aa6b77600678c7a56" style="width: 100.0%; height: 100.0%;">Priority Rescue Target</div>`)[0];
+                popup_dca95e48068dd1e50eced68154ddfdf3.setContent(html_23dfa0c8a761094aa6b77600678c7a56);
+            
+        
+
+        marker_14868d228e242c5c15a1e08e75461405.bindPopup(popup_dca95e48068dd1e50eced68154ddfdf3)
+        ;
+
+        
+    
+    
+                marker_14868d228e242c5c15a1e08e75461405.setIcon(icon_f622343e62f542ff55964903a2eb86b2);
+            
+    
+            var layer_control_75ea94fedba73d17495284d9bca8dc47_layers = {
+                base_layers : {
+                    "openstreetmap" : tile_layer_62673ff07fbebbc918654531f3c0e859,
+                    "Satellite Imagery" : tile_layer_59cf3bf354ac85e1f6090c6d5044fc1a,
+                },
+                overlays :  {
+                },
+            };
+            let layer_control_75ea94fedba73d17495284d9bca8dc47 = L.control.layers(
+                layer_control_75ea94fedba73d17495284d9bca8dc47_layers.base_layers,
+                layer_control_75ea94fedba73d17495284d9bca8dc47_layers.overlays,
+                {
+  "position": "topright",
+  "collapsed": true,
+  "autoZIndex": true,
+}
+            ).addTo(map_a5d3868b42ba9baf68820da39feddb96);
+
+        
+</script>
+</html>
